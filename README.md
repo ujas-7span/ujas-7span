@@ -59,15 +59,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imujas)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/imujas)
 
-## 📈 Contribution Graph (2026)
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=ujas-7span&theme=react-dark&hide_border=true&area=true&from=2026-01-01&to=2026-12-31)
-
-## 🐍 Contribution Snake
-
-<!-- Requires a one-time GitHub Actions setup — see note below -->
-![](https://raw.githubusercontent.com/ujas-7span/ujas-7span/output/github-contribution-grid-snake-dark.svg)
-
 ## 💬 Random Dev Quote
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
