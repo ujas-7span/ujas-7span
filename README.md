@@ -9,7 +9,7 @@
 - 👨 Ujas Patel
 - 🧢 Lead Software Engineer | Backend & Laravel Specialist
 - 📍 Ahmedabad, Gujarat, India 🇮🇳
-- 🕒 7+ years building scalable, high-performance web applications
+- 🕒 8+ years building scalable, high-performance web applications
 
 ## 💻 My Tech-Stack
 
